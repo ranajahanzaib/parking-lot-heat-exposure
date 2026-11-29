@@ -1,0 +1,33 @@
+[project]
+name = "thermal-atlas"
+version = "0.1.0"
+description = "Reproducible geospatial analysis of surface parking and urban heat"
+requires-python = ">=3.11"
+dependencies = [
+  "duckdb",
+  "fastapi",
+  "geopandas",
+  "httpx",
+  "numpy",
+  "pandas",
+  "pydantic",
+  "pyarrow",
+  "pystac-client",
+  "rasterio",
+  "scipy",
+  "shapely",
+  "uvicorn[standard]",
+  "planetary-computer>=1.0.0",
+  "pillow>=13.0.0",
+  "exactextract>=0.3.0",
+]
+
+[dependency-groups]
+dev = ["pytest", "ruff"]
+
+[tool.ruff]
+line-length = 100
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]
