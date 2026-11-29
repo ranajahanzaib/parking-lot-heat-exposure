@@ -1,10 +1,15 @@
-Fixes #<issue_number_goes_here>
+## Summary
 
-> It's a good idea to open an issue first for discussion.
+Describe the change and its motivation.
 
-**Description**
-A brief summary of what this PR does and why.
+## Validation
+
+List the commands run and their results. For data or analysis changes, include sources, dates, and relevant limitations.
 
 - [ ] Tests pass
-- [ ] README updated if needed
-- [ ] No breaking changes (or described below)
+- [ ] Documentation updated where needed
+- [ ] No credentials, private data, or generated datasets included
+
+## Breaking changes
+
+Describe any breaking changes, or write “None.”

@@ -1,46 +1,32 @@
 ## Contributing
 
-We welcome contributions of all kinds to improve this project! Here's how you can get involved:
+Contributions to Thermal Atlas are welcome. For substantial changes, open an issue first so the scope and scientific assumptions can be discussed before implementation.
 
-1. **Fork the Repository**: Start by forking the repository to your GitHub account.
+### Development setup
 
-2. **Clone Your Fork**: Clone the forked repository to your local machine:
-
-   ```bash
-   git clone <repo_url>
-   cd repo_dir
-   ```
-
-3. **Create a Branch**: Create a new branch for your feature or bug fix:
+1. Fork and clone the repository:
 
    ```bash
-   git checkout -b feature-name
+   git clone https://github.com/ranajahanzaib/parking-lot-heat-exposure.git
+   cd parking-lot-heat-exposure
    ```
 
-4. **Make Changes**: Make your changes to the codebase. Be sure to follow existing code style and conventions.
-
-5. **Commit Changes**: Commit your changes with a clear and descriptive message:
+2. Install the Python and web dependencies, then acquire the parking data:
 
    ```bash
-   git commit -m "Add detailed description of the changes"
+   make setup
+   make ingest
    ```
 
-6. **Push Changes**: Push your changes to your fork:
+3. Start the API and web application with `make dev`. The atlas is available at `http://localhost:3000`.
 
-   ```bash
-   git push origin feature-name
-   ```
+### Changes and pull requests
 
-7. **Submit a Pull Request**: Open a pull request from your branch to the main repository's branch. Include a detailed description of your changes and the problem they solve.
+- Keep data sources, acquisition dates, processing choices, and measurement limitations explicit.
+- Do not present synthetic values as observations or infer temperature from optical imagery.
+- Add or update tests for analytical changes.
+- Run `make test`, `make lint`, and `make build` before opening a pull request.
+- Describe the change, evidence, limitations, and data or dependency changes in the pull request.
+- Do not commit downloaded datasets, processed rasters, credentials, local environment files, or generated build output.
 
-8. **Review and Feedback**: Participate in the review process. Make any requested changes, and your contribution will be merged!
-
-### Guidelines
-
-- Ensure your code follows the existing style and conventions.
-- Include tests for any new functionality or bug fixes.
-- Write clear, concise commit messages and pull request descriptions.
-
-### Issues
-
-Feel free to report bugs or suggest enhancements by creating an issue. Be sure to include detailed information about the problem and, if possible, steps to reproduce it.
+Report defects and propose improvements through the repository's issue templates. See the [Code of Conduct](CODE_OF_CONDUCT.md) before participating.
